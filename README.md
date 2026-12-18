@@ -25,6 +25,7 @@ Reads device build, display and WebView signals with consent, then exports hashe
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="NEXORA Capture phone screenshot" width="300" /> |
 
+
 </div>
 
 Package: io.github.sudiptokumar.nexoracapture
@@ -37,11 +38,10 @@ Test candidate 1.0.0.
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Platform | Android |
-| Package | io.github.sudiptokumar.nexoracapture |
-| Status | Test candidate 1.0.0 |
+- **Platform** — Android
+- **Package** — io.github.sudiptokumar.nexoracapture
+- **Status** — Test candidate 1.0.0
+
 
 ## Author
 
@@ -51,12 +51,11 @@ Test candidate 1.0.0.
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Reads | Build brand/model/device/product/fingerprint, security patch, density, SKU/CSC, WebView UA |
-| Consent | Session nonce and explicit consent checkbox |
-| Export | Hashed JSON evidence file |
-| Privacy | No IMEI/serial, no INTERNET permission |
+- **Reads** — Build brand/model/device/product/fingerprint, security patch, density, SKU/CSC, WebView UA
+- **Consent** — Session nonce and explicit consent checkbox
+- **Export** — Hashed JSON evidence file
+- **Privacy** — No IMEI/serial, no INTERNET permission
+
 
 ## How it works
 
